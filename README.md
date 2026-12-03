@@ -79,7 +79,7 @@ I enjoy exploring datasets, spotting trends, and solving problems through a data
 <div>
   <a href="https://www.linkedin.com/in/sachin-banjara/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://twitter.com/sachinbanjara72"><img src="https://img.shields.io/badge/Twitter-0A0A0A?style=for-the-badge&logo=x&logoColor=white"/></a>
-  <a href="mailto:forbusinesswork72@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A0A0A?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:officialsachinbanjara@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A0A0A?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </div>
 
 <br>
