@@ -13,17 +13,16 @@
 
 👋 Hi there! I'm Sachin — A Data Specialist & MIS professional who enjoys bringing order to messy data and turning it into something useful.
 
-I have 5+ years of combined experience across data management, MIS coordination, and process optimization, and I'm currently expanding into Python-based data analysis.
+I have 5+ years of combined experience across data management, MIS coordination, and process optimization.
 
 A little more about me:
 
 - 📈 **Data Specialist** at Leads Power Pvt Ltd — ensured data integrity and optimized business processes. Maintained data storage and          cleaned data regularly to ensure database accuracy.
-- 🧾 **Data Operator** (Part-Time) | Leads Power (An IT Experts Company) — Entered, updated, and verified records in Excel and Google Sheets. Cleaned and organized data by removing duplicates and errors.
+- 🧾 **Data Operator** (Part-Time) | Leads Power (An IT Experts Company) — Entered, updated, and verified records in Excel.Cleaned and organized data by removing duplicates and errors.
 - 🧾 Former **MIS Coordinator** at Advocate Office — managed 4500+ case-file tracking, court schedules, and data validation systems
 - 📊 Skilled in 👉 MS Office (Word, Excel), Google Sheets formulas & Docs
   👉 Advanced Excel: VLOOKUP/XLOOKUP, Pivot Tables, Conditional Formatting, Data Validation, Power Query 
   
-- 🐍 Currently learning **Python, Pandas, NumPy, and PostgreSQL** to build stronger data-analysis capabilities
 - ✍️ Also enjoy creative content writing alongside technical work
 
 I enjoy exploring datasets, spotting trends, and solving problems through a data-driven approach.
@@ -80,6 +79,7 @@ I enjoy exploring datasets, spotting trends, and solving problems through a data
   <a href="https://www.linkedin.com/in/sachin-banjara/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://twitter.com/sachinbanjara72"><img src="https://img.shields.io/badge/Twitter-0A0A0A?style=for-the-badge&logo=x&logoColor=white"/></a>
   <a href="mailto:officialsachinbanjara@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A0A0A?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://sachin-banjara.github.io/"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=Portfolio&logoColor=white"/></a>
 </div>
 
 <br>
