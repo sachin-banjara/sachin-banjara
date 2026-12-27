@@ -1,4 +1,4 @@
-<<p align="center"><img src="sachin-banner.png" width="100%" alt="Sachin Banjara banner" /></p>
+<p align="center"><img src="sachin-github-banner.png" width="100%" alt="Sachin Banjara banner" /></p>
 <h1 align="center">Hi 👋, I'm Sachin Banjara</h1>
 
 <!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
