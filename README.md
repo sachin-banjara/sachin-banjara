@@ -1,5 +1,4 @@
 <p align="center"><img src="sachin-github-banner.png" width="100%" alt="Sachin Banjara banner" /></p>
-<h1 align="center">Hi 👋, I'm Sachin Banjara</h1>
 
 <!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 <!--- -- About ME  --------------------------------------------------------------------------------------------------------------------------------------- -->
@@ -11,7 +10,7 @@
 
 <i>Turning data into insights, one analysis at a time.</i> <br><br>
 
-👋 Hi there! I'm Sachin — A Data Specialist & MIS professional who enjoys bringing order to messy data and turning it into something useful.
+👋 Hi there! I enjoy bringing order to messy data and turning it into something useful.
 
 I have 5+ years of combined experience across data management, MIS coordination, and process optimization.
 
@@ -39,32 +38,13 @@ I enjoy exploring datasets, spotting trends, and solving problems through a data
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
-</br>
-<!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
-<!--- -- Skills Section ---------------------------------------------------------------------------------------------------------------------------------- -->
-<!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 
-## 🛠️ Languages and Tools
+## 🛠️ Tools I Use
 
 <p align="left">
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/>
-  </a>
-  <a href="https://numpy.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40"/>
-  </a>
-  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  </a>
-  <a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="Excel/MS Office" width="40" height="40"/>
-  </a>
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge" alt="Microsoft Excel" />
+  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
 <br>
@@ -90,5 +70,7 @@ I enjoy exploring datasets, spotting trends, and solving problems through a data
 
 <br>
 
-<hr>
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:161b22,100:1f6feb" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:ddf4ff,100:0969da" width="100%" alt="" />
+</picture>
