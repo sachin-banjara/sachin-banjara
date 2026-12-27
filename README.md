@@ -1,4 +1,4 @@
-<p align="center"><img src="sachin-github-banner.png" width="100%" alt="Sachin Banjara banner" /></p>
+<p align="center"><img src="https://res.cloudinary.com/jnvcgool/image/upload/v1798374730/sachin-github-banner.png" width="100%" alt="Sachin Banjara banner" /></p>
 
 <!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 <!--- -- About ME  --------------------------------------------------------------------------------------------------------------------------------------- -->
